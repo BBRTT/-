@@ -1,0 +1,16 @@
+</body><!-- 로그인 화면 -->
+<div id="login-area">
+  <h2>LOGIN</h2>
+  <input id="email" type="email" placeholder="이메일">
+  <input id="password" type="password" placeholder="비밀번호">
+  <button id="login">로그인</button>
+  <button id="signup">회원가입</button>
+</div>
+
+<!-- 회원 전용 화면 -->
+<div id="member-area" style="display:none;">
+  <h2>MEMBERS ONLY</h2>
+  <p>회원 전용 페이지입니다.</p>
+  <button id="logout">로그아웃</button>
+</div>
+</html>
